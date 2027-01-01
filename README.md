@@ -1,25 +1,29 @@
-# Data Jobs Dashboard w/PBI
+# My Power BI Dashboard Portfoilio
 
-![Dashboard Page 1](/images/dashboard%20page%201.png)
+Hi all data enthusiasts. This repository is a collection of Power BI dashboards that i developed. It tracks my journey in using Power BI from foundational reports to more advanced interactive analyses, all aimed at turning data into clear, actionable insights.
 
-## Introduction
+# Featured Dashboards
 
-This dashboard was created for **Job Seekers, Job Transitioners and Job Swappers** to solve a common problem ;  Information about the data job market is scattered and hard to grasp. Using a real-world dataset of 2024 data science job postings, this project provides a  single, easy to use interface to explore market trends and compensation.
+Explore the dahsboards below. Each has its own dedicated README with more details on the build process and specific pictures.
 
-## Dashboard Overview
+## Data Jobs Dashboard 1.0
 
-### Pasge 1 - High Level Market View
+![DATA JOBS DB GIF](/images/dashboard%20page%201.png)
 
-![Dashboard Page 1](/images/dashboard%20page%201.png)
+## Key Power BI skills utilized :
 
-This is your mission control for the data job market. It showcase key KPIslike total job count, median salaries, and yop job titles to give you a quick understandingof what's happening in the job market at a glance.
+1) Dashboard Layout and Design
+2) Power Query (ETL & Data Shaping)
+3) Basic Data Modelling (Table Relationships)
+4) Implicit Measures and Standard Aggregration
+5) Core charts (Bar, Line, Area, Column)
+6) Map visualization for Geospatial Data
+7) KPI Cards and Detailed Data Tables
+8) Interactive Slicers for filtering
+9) Buttons and bookmarks for page navigation
+10) Drill through functionality
 
-### Page 2 - Job Title Drill Through
+[ ## View Full Project 1 Details
+->] (/[text](<DATA JOBS DASHBOARD 1.0/README.md>)(/DATA JOBS DASHBOARD 1.0/README.md>)
 
-![Dashboard Page 1](/images/dashboard%20page%202.png)
 
-This is the deep-dive page. From the main dashboard, you can drill through to this view to get specific details for a single job title, including salary ranges, work from home stats, top hiring platform and a global job map locations.
-
-## Conclusion
-
-This dashboard showcases how Power BI can transform raw job posting data into a powerful tool for career analysis. It allows users to slice, filter and drill through data to make informed decisions about their career paths.
