@@ -24,6 +24,6 @@ Explore the dashboards below. Each has its own dedicated README with more detail
 9. Buttons and Bookmarks for Page Navigation
 10. Drill-Through Functionality
 
-[**➡️View Full Project Details**](/DATA-JOBS-DASHBOARD-1.0/README.md)
+[**➡️View Full Project 1 Details**](/DATA-JOBS-DASHBOARD-1.0/README.md)
 
 
